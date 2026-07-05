@@ -1,22 +1,14 @@
 # Hands on Machine Learning
 
-A comprehensive guide to mastering machine learning techniques, designed for Data Scientists and enthusiasts alike.
+This repo contains notebooks explaining different machine learning techniques every Data Scientist should know. 
 
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/PartORG/hands_on_ml/workflow-02.yml?branch=main)](https://github.com/PartORG/hands_on_ml/actions/workflows/workflow-02.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+Notebook [Scaling & Hyperparameter Tuning](1_Scaling_Hyperparameter_Tuning.ipynb) will show you two different ways to scale your data and tune the hyperparameters of your models. Furthermore, it will introduce the concept of cross-validation.
 
-## Introduction
+In the notebook [Exercise_Machine_Learning](2_Exercise_Machine_Learning.ipynb), you will have the chance to practice what you have seen in the previous notebooks. Before you start, make sure to download the data from the database.
 
-This repository contains a series of Jupyter notebooks that cover essential machine learning techniques every Data Scientist should know. Each notebook is designed to be self-contained, providing practical examples and exercises to help you deepen your understanding.
-
-The primary workflow involves:
-
-1. **Scaling & Hyperparameter Tuning**: Learn how to scale data and tune model hyperparameters using cross-validation.
-2. **Exercise_Machine_Learning**: Practice the techniques learned in previous notebooks by working with real-world data.
-3. **Feature Engineering**: Explore various feature engineering techniques, including imputation, one-hot encoding, binning, scaling, and feature creation.
+The BONUS notebook [Feature Engineering](3_BONUS_Feature_Engineering.ipynb) provides an example of the most common feature engineering techniques and their usage (imputation, one-hot encoding, binning, scaling, feature creation).
 
 ## Table of Contents
-
 - [Features](#features)
 - [How It Works](#how-it-works)
 - [Technology Stack](#technology-stack)
@@ -33,38 +25,37 @@ The primary workflow involves:
 ## Features
 
 ### Scaling & Hyperparameter Tuning
-- **What it does**: Demonstrates how to scale data and tune model hyperparameters using cross-validation.
-- **Why it exists**: Essential for building robust machine learning models that generalize well to new data.
-- **Why it is useful**: Improves model performance and prevents overfitting.
+- **What it does:** Demonstrates how to scale data and tune hyperparameters using different techniques.
+- **Why it exists:** Essential for building robust machine learning models that generalize well.
+- **Why it is useful:** Improves model performance by optimizing both feature scaling and hyperparameter settings.
 
 ### Exercise_Machine_Learning
-- **What it does**: Provides hands-on practice with real-world datasets.
-- **Why it exists**: Reinforces theoretical knowledge through practical application.
-- **Why it is useful**: Enhances problem-solving skills and prepares you for real-world challenges.
+- **What it does:** Provides hands-on practice with the concepts learned in previous notebooks.
+- **Why it exists:** Reinforces understanding through practical application.
+- **Why it is useful:** Enhances learning and retention of machine learning techniques.
 
 ### Feature Engineering
-- **What it does**: Explains various techniques to enhance model performance by creating new features from existing data.
-- **Why it exists**: Crucial for building more accurate and interpretable models.
-- **Why it is useful**: Improves model predictive power and reduces overfitting.
+- **What it does:** Explains various feature engineering techniques to improve model performance.
+- **Why it exists:** Crucial for creating meaningful features that capture the underlying patterns in data.
+- **Why it is useful:** Leads to better model accuracy and generalization.
 
 ## How It Works
 
-The repository follows a structured workflow:
-
-1. **Set Up Environment**: Install the required packages using `requirements.txt`.
-2. **Download Data**: Unzip the data file provided in the repository.
-3. **Run Notebooks**: Execute the Jupyter notebooks to learn and practice machine learning techniques.
+The repository consists of a series of Jupyter notebooks designed to teach different machine learning techniques. Each notebook covers specific topics, from scaling and hyperparameter tuning to feature engineering and classifier calibration. The workflow involves setting up the environment, installing dependencies, downloading data, and running the notebooks.
 
 ## Technology Stack
 
 | Technology | Purpose |
 |------------|---------|
-| Jupyter Notebook | Interactive environment for running Python code, visualizations, and documentation. |
-| Matplotlib & Seaborn | Libraries for creating static, animated, and interactive visualizations in Python. |
-| NumPy & Pandas | Fundamental packages for scientific computing with Python. |
-| scikit-learn | Simple and efficient tools for data mining and data analysis. |
-| python-dotenv | Loads environment variables from a `.env` file into `os.environ`. |
-| psycopg2-binary & SQLAlchemy | Libraries for working with PostgreSQL databases in Python. |
+| **Jupyter Notebook** | Interactive computing environment for creating and sharing documents that contain live code, equations, visualizations, and narrative text. |
+| **Matplotlib** | A plotting library in Python used for creating static, interactive, and animated visualizations in Python. |
+| **Seaborn** | A data visualization library based on Matplotlib that provides a high-level interface for drawing attractive statistical graphics. |
+| **NumPy** | A fundamental package for scientific computing with Python, providing support for large, multi-dimensional arrays and matrices, along with a collection of mathematical functions to operate on these arrays. |
+| **Pandas** | A data manipulation library in Python that provides data structures and operations for manipulating numerical tables and time series. |
+| **Scikit-learn** | A machine learning library in Python that provides simple and efficient tools for data mining and data analysis, built on NumPy, SciPy, and matplotlib. |
+| **python-dotenv** | A Python package to load environment variables from a `.env` file into `os.environ`, making it easy to manage configuration settings. |
+| **psycopg2-binary** | A PostgreSQL database adapter for Python that allows you to interact with PostgreSQL databases using Python code. |
+| **SQLAlchemy** | An SQL toolkit and Object-Relational Mapping (ORM) system for Python, providing a full suite of well-known enterprise-level persistence patterns.
 
 ## Requirements
 
@@ -76,12 +67,14 @@ The project requires the following runtime dependencies:
 - Seaborn
 - NumPy
 - Pandas
-- scikit-learn
+- Scikit-learn
 - python-dotenv
 - psycopg2-binary
 - SQLAlchemy
 
 ## Installation
+
+To set up your environment, follow these steps:
 
 ### macOS
 
@@ -95,7 +88,7 @@ pip install -r requirements.txt
 
 ### WindowsOS
 
-#### PowerShell CLI
+For PowerShell CLI:
 
 ```powershell
 pyenv local 3.11.3
@@ -105,7 +98,7 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-#### Git-Bash CLI
+For Git-Bash CLI:
 
 ```bash
 pyenv local 3.11.3
@@ -115,27 +108,66 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
+The data used in this notebook is saved in a `.zip` file. To unzip it, copy the block below into your terminal:
+
+```bash
+unzip data.zip
+```
+
 ## Configuration
 
-No specific configuration is required beyond setting up the virtual environment and installing dependencies.
+No specific configuration files or environment variables are required for running the notebooks.
 
 ## Quick Start
 
-1. Fork the repository.
-2. Set up a new virtual environment using the provided commands.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/PartORG/hands_on_ml.git
+   cd hands_on_ml
+   ```
+
+2. Set up the virtual environment and install dependencies:
+   - macOS:
+     ```bash
+     pyenv local 3.11.3
+     python -m venv .venv
+     source .venv/bin/activate
+     pip install --upgrade pip
+     pip install -r requirements.txt
+     ```
+   - WindowsOS (PowerShell):
+     ```powershell
+     pyenv local 3.11.3
+     python -m venv .venv
+     .venv\Scripts\Activate.ps1
+     python -m pip install --upgrade pip
+     pip install -r requirements.txt
+     ```
+   - WindowsOS (Git-Bash):
+     ```bash
+     pyenv local 3.11.3
+     python -m venv .venv
+     source .venv/Scripts/activate
+     python -m pip install --upgrade pip
+     pip install -r requirements.txt
+     ```
+
 3. Unzip the data file:
-    ```bash
-    unzip data.zip
-    ```
-4. Open the Jupyter notebooks in your preferred IDE or directly from the browser.
+   ```bash
+   unzip data.zip
+   ```
+
+4. Open a Jupyter Notebook and run the notebooks in sequence.
 
 ## Usage
 
-Run the Jupyter notebooks to explore and practice machine learning techniques:
+To run the notebooks, open them in your Jupyter environment:
 
-- **1_Scaling_Hyperparameter_Tuning.ipynb**: Learn about scaling and hyperparameter tuning.
-- **2_Exercise_Machine_Learning.ipynb**: Practice with real-world data.
-- **3_BONUS_Feature_Engineering.ipynb**: Explore feature engineering techniques.
+```bash
+jupyter notebook
+```
+
+Navigate to the notebooks in the browser and execute the cells as needed.
 
 ## Project Structure
 
@@ -167,14 +199,29 @@ hands_on_ml/
 └── requirements.txt
 ```
 
+- **.github/workflows/**: Contains GitHub Actions workflows for testing and notifications.
+- **.gitignore**: Specifies files to be ignored by Git.
+- **1_Scaling_Hyperparameter_Tuning.ipynb** and **1_Scaling_Hyperparameter_Tuning_Moses.ipynb**: Notebooks explaining scaling and hyperparameter tuning.
+- **2_Exercise_Machine_Learning.ipynb**: Notebook for practicing machine learning techniques.
+- **3_BONUS_Feature_Engineering.ipynb**: Bonus notebook on feature engineering.
+- **4_Classifier_calibration.ipynb**: Notebook on classifier calibration.
+- **README.md**: This file.
+- **env/**: Virtual environment directory (not shown).
+- **images/**: Directory containing various images used in the notebooks.
+
 ## Development
 
-The repository includes GitHub workflows for testing and notifications. Contributions are welcome, but please ensure that all changes are well-documented and tested.
+The development workflow involves:
+
+1. Cloning the repository.
+2. Setting up a virtual environment and installing dependencies.
+3. Running the Jupyter notebooks to understand and modify the code.
+4. Committing changes and pushing them to the remote repository.
 
 ## Limitations
 
-- The notebooks assume a basic understanding of Python and machine learning concepts.
-- Some features may require additional setup or configuration depending on your environment.
+- The project assumes familiarity with Python and basic machine learning concepts.
+- No support for Windows environments without PowerShell or Git-Bash.
 
 ## License
 
